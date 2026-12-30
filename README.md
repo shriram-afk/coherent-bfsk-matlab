@@ -14,17 +14,13 @@ The modulation and demodulation are implemented directly in MATLAB, without usin
 
 The bit rate is 1 kbps and the sampling frequency is 32 kHz, giving 32 samples per bit. Both reference tones have equal energy and are orthogonal over a bit interval.
 
-## Results
+## BER analysis
 
-![BER vs Eb/N0](results/ber_reference.png)
-
-The theoretical bit error rate for coherent orthogonal BFSK is
+The theoretical bit error rate for coherent orthogonal BFSK is:
 
 `Pb = 0.5 * erfc(sqrt(Eb / (2*N0)))`
 
-At 4 dB, the reference simulation gave a BER of 0.05614, compared with the theoretical value of 0.05650.
-
-The plot shows an independent Python verification of the algorithm. The revised MATLAB script has not yet been run in MATLAB.
+The MATLAB script compares simulated BER with this theoretical curve over an Eb/N0 range of 0 to 10 dB. Simulation results will be added as the project progresses.
 
 ## Running the simulation
 
