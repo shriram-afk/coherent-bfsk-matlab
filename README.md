@@ -20,7 +20,7 @@ The bit rate is 1 kbps and the sampling frequency is 32 kHz, giving 32 samples p
 
 The theoretical bit error rate for coherent orthogonal BFSK is
 
-$$P_b = \frac{1}{2}\operatorname{erfc}\left(\sqrt{\frac{E_b}{2N_0}}\right)$$
+`Pb = 0.5 * erfc(sqrt(Eb / (2*N0)))`
 
 At 4 dB, the reference simulation gave a BER of 0.05614, compared with the theoretical value of 0.05650.
 
